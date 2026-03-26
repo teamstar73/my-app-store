@@ -1,0 +1,5 @@
+{
+  "name": "My App Store",
+  "description": "A personal PWA app store to manage and launch your favorite web applications.",
+  "requestFramePermissions": []
+}
